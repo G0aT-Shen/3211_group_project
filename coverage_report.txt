@@ -1,5 +1,5 @@
 Model line coverage (stdlib trace; includes unexecuted executable lines)
-Python 3.12.14
+Python 3.9.6
 Tests: 120, failures: 0, errors: 0
 Skipped: 1
 Scope: every .py file in model/. CLI/controller/storage/view/tests are excluded from denominator.

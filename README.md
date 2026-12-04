@@ -29,9 +29,9 @@ Verified on macOS with Python 3.9.6 and 3.12.14, 17 November 2026: **120 tests, 
 ## Documents and media
 - [SRS](output/pdf/SRS.pdf), [design and API contracts](output/pdf/design.pdf), [developer manual](output/pdf/dev_manual.pdf), [user manual](output/pdf/user_manual.pdf).
 - [Requirements coverage](requirements_coverage.pdf), [model coverage PDF](coverage_report.pdf), [reproducible text report](coverage_report.txt).
-- [Presentation slides](output/presentation/PIM_presentation.pdf), [system-use demo](output/demo/system_demo.mp4).
+- [Presentation slides](output/presentation/PIM_presentation.pdf), [group presentation recording](output/presentation/group_presentation.mp4), [system-use demo](output/demo/system_demo.mp4).
 - [GenAI assistance disclosure](output/pdf/ai_usage.pdf). Code, tests, documents and presentation materials received assistance from Codex, Claude Code and DeepSeek Harness as described there.
+- [Project Honour Declaration](<Project Honour Declaration - 2026.docx>) signed by all members, recording the agreed contributions and GenAI use.
 
-For the final ZIP, add the completed official **Honour Declaration** at the ZIP root and the separate **group presentation MP4**. These two files are not present in this project folder. The group presentation must be at most five minutes, with each member presenting for at least one minute, showing their face and student ID at the start and keeping their face visible while speaking. Agree and record contribution percentages in the official form.
-
-Keep `model/`, `cli/`, `controller/`, `storage/`, `view/`, `tests/`, `tools/check_coverage.py`, `main.py` and the Windows launcher together. Exclude `.git/`, caches and temporary personal .pim files when creating the ZIP.
+## Submission
+The final ZIP is built from the project root so that the Honour Declaration sits at the archive root: `main.py`, `model/`, `cli/`, `controller/`, `storage/`, `view/`, `tests/`, `tools/check_coverage.py`, `run_windows.cmd`, `pyproject.toml`, `README.md`, both root-level reports, the completed Honour Declaration, and `output/` with all documents, the slides and both videos. Exclude `.git/`, `.coverage/`, `__pycache__/`, `submission/` (local checking material), `*.pim` and operating-system caches. The group presentation recording must stay at most five minutes, with each member presenting for at least one minute, showing their face and student ID at the start and keeping their face visible while speaking.
